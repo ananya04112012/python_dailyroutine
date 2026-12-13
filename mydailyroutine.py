@@ -1,0 +1,7 @@
+print("My Daily Routine:")
+print("I wake up at 6:30 am everyday to go to school.")
+print("I return back home at 3:45 pm.")
+print("Till 6 pm, I watch tv, play video games, study, draw or be on my phone. On some days, I attend classes.")
+print("Till 8 pm, I go outside, play pickleball or  hang out with my friends. I complete my assignments sometimes too.")
+print("By 10 pm, I have dinner and sleep to wake up early.")
+print("Since I only study on weekdays, my total study time for the week is: ", 1*5,"hours")
